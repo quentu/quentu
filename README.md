@@ -12,62 +12,38 @@ Computer Science & Engineering | UC Merced '26
 
 </div>
 
----
-
-
 ### About Me
 
-I'm a Computer Science and Engineering graduate from the University
-of California, Merced, with two years of professional IT experience
-and a passion for systems administration, DevOps, and computing
-infrastructure.
+Computer Science and Engineering graduate from UC Merced with two
+years of professional IT experience. Passionate about systems
+administration, DevOps, Linux, networking, distributed systems,
+and self-hosted infrastructure.
 
-My interests span Linux, networking, virtualization, containerization,
-distributed systems, infrastructure automation, and self-hosted
-technologies. I enjoy experimenting with hardware and software,
-exploring emerging technologies, and building systems from the
-ground up.
+I enjoy experimenting with hardware and software, building systems
+from the ground up, and exploring cybersecurity, digital privacy,
+OSINT, digital forensics, and intelligence operations. 
 
-I'm also interested in cybersecurity, digital privacy, open-source
-intelligence (OSINT), digital forensics, and intelligence operations.
-
-Currently seeking opportunities in IT, systems engineering, DevOps,
-cybersecurity, and related technical fields where I can apply my
-knowledge and continue growing as an engineer.
-
+Currently seeking opportunities in IT, systems administration, DevOps, infrastructure engineering, cybersecurity, and related technical fields.
 
 ### 🛠️ Technologies & Tools
 
-**Infrastructure & Systems**
-
-[![Infrastructure](https://skillicons.dev/icons?i=linux,arch,debian,ubuntu,docker,kubernetes,nginx&theme=dark)](https://skillicons.dev)
-
-**Development & Automation**
-
-[![Development](https://skillicons.dev/icons?i=python,bash,cpp,git,github,githubactions,fastapi&theme=dark)](https://skillicons.dev)
-
-**Databases & Observability**
-
-[![Databases](https://skillicons.dev/icons?i=postgres,sqlite,prometheus,grafana&theme=dark)](https://skillicons.dev)
-
-**Additional Technologies**
+[![Skills](https://skillicons.dev/icons?i=linux,arch,debian,ubuntu,docker,kubernetes,nginx,python,bash,cpp,git,github,githubactions,fastapi,postgres,sqlite,prometheus,grafana&perline=9&theme=dark)](https://skillicons.dev)
 
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white)
 ![OpenZFS](https://img.shields.io/badge/OpenZFS-2A667F?style=flat-square&logo=openzfs&logoColor=white)
 ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white)
 ![Tailscale](https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white)
 
----
-
 ### Featured Projects
 
-| Project | Description | Technologies |
-| :--- | :--- | :--- |
-| 🖥️&nbsp;[UST-NET](https://github.com/quentu/ust-net-homelab) | Personal homelab focused on self-hosted infrastructure, distributed systems, and automation | Proxmox, Kubernetes, ZFS |
-| 📊&nbsp;[PyDash](https://github.com/quentu/PyDash) | Lightweight CLI dashboard for server status and system monitoring | Python, Linux |
-| 🔍&nbsp;[LibreTrace](https://github.com/quentu/LibreTrace) | Self-hosted OSINT platform for digital footprint auditing and investigations | Python, FastAPI, PostgreSQL, Docker |
+| Project | Description |
+| :--- | :--- |
+| 🖥️&nbsp;[UST-NET](https://github.com/quentu/ust-net-homelab) | Self-hosted infrastructure, distributed systems, and automation |
+| 📊&nbsp;[PyDash](https://github.com/quentu/PyDash) | CLI dashboard for server status and monitoring |
+| 🔍&nbsp;[LibreTrace](https://github.com/quentu/LibreTrace) | Self-hosted OSINT and digital investigation platform |
 
 ---
+
 <div align="center">
 
 *The best way to understand a system is to build one.*
