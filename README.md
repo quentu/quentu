@@ -8,7 +8,7 @@
 Computer Science & Engineering | UC Merced '26
 
 [![Website](https://img.shields.io/badge/Website-quentu.dev-181717?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://quentu.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/quentu/)
 
 </div>
 
